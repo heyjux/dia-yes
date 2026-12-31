@@ -51,3 +51,4 @@ fieldset button{font-weight:500;background:#fff}legend{color:var(--ink)}
 figcaption{color:var(--soft)}
 @media(max-width:480px){.en{font-size:20px}}
 .h{text-align:center}.h p{margin-inline:auto;text-wrap:balance}.h .bt{justify-content:center}
+.vz{order:0}
