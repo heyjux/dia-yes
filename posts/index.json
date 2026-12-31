@@ -1,1 +1,40 @@
-[{"slug": "2026-12-27-dunesday", "date": "2026-12-27", "topic": "Cinema", "title": "Two big movies, one crazy weekend", "titlePt": "Dois filmes grandes, um fim de semana maluco", "summary": "Vingadores e Duna chegaram aos cinemas quase juntos. Os fãs deram um nome para isso: Dunesday.", "seconds": 414}, {"slug": "2026-12-29-times-square-ball", "date": "2026-12-29", "topic": "Cultura", "title": "The ball that brings the New Year", "titlePt": "A bola que traz o Ano-Novo", "summary": "Em Nova York, o ano só começa quando uma bola gigante de luz termina de descer. Conheça a história dessa tradição de mais de cem anos.", "seconds": 424}]
+[
+ {
+  "slug": "2026-12-27-dunesday",
+  "date": "2026-12-27",
+  "topic": "Cinema",
+  "title": "Two big movies, one crazy weekend",
+  "titlePt": "Dois filmes grandes, um fim de semana maluco",
+  "summary": "Vingadores e Duna chegaram aos cinemas quase juntos. Os fãs deram um nome para isso: Dunesday.",
+  "seconds": 414,
+  "img": "img/2026-12-27-lero-cinema.jpg",
+  "alt": "O Lero, balão de fala amarelo, de óculos 3D e com pipoca no cinema, com a tela dividida entre um deserto e uma cidade à noite",
+  "tag": "Duna e Avengers",
+  "credit": [
+   {
+    "t": "Dia Yes, feita com IA"
+   }
+  ],
+  "legend": "O Lero não quis escolher só um filme.",
+  "arte": true
+ },
+ {
+  "slug": "2026-12-29-times-square-ball",
+  "date": "2026-12-29",
+  "topic": "Cultura",
+  "title": "The ball that brings the New Year",
+  "titlePt": "A bola que traz o Ano-Novo",
+  "summary": "Em Nova York, o ano só começa quando uma bola gigante de luz termina de descer. Conheça a história dessa tradição de mais de cem anos.",
+  "seconds": 424,
+  "img": "img/2026-12-29-lero-ano-novo.jpg",
+  "alt": "O Lero, balão de fala amarelo, de chapéu de festa embaixo de uma bola espelhada, com fogos, uma multidão e uma placa com 2027",
+  "tag": "Ano-Novo",
+  "credit": [
+   {
+    "t": "Dia Yes, feita com IA"
+   }
+  ],
+  "legend": "O Lero já está pronto para 2027.",
+  "arte": true
+ }
+]

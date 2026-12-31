@@ -1,4 +1,4 @@
-/* Treino de pronúncia do Dia Sim English.
+/* Treino de pronúncia do Dia Yes.
    Usa só recursos gratuitos do navegador: SpeechRecognition (ouvir) e speechSynthesis (falar). */
 const Treino=(()=>{
 'use strict';
@@ -165,7 +165,7 @@ function top(){return`<div class="t-top"><div><span>Parágrafo ${pi+1} de ${P.pa
 const words=r=>list[si].split(/\s+/).map((w,i)=>`<button data-a="word" data-w="${esc(w)}"${r?` class="${r.words[i].st}"`:''}>${esc(w)}</button>`).join(' ');
 function draw(){
  hush();quiet();tries=0;list=split(P.paragraphs[pi].en);const x=P.paragraphs[pi];
- if(!store.get('treino-aviso',0)&&SR){dlg.innerHTML=top()+`<div class="t-body"><h2 style="font-size:34px;margin-bottom:16px">Vamos treinar a fala</h2><p>Ouça a frase, toque em <b>Falar</b> e leia em voz alta. O site mostra quais palavras ele entendeu e dá dicas para as outras.</p><p>Na primeira vez, o navegador pede para usar o microfone. Toque em <b>Permitir</b>.</p><p>Para entender a fala, o navegador pode enviar o áudio a um servidor dele, como o do Google ou o da Apple. Este site não grava nem guarda a sua voz.</p><button class="t-next" data-a="ok">Entendi, começar</button></div>`;return}
+ if(!store.get('treino-aviso',0)&&SR){dlg.innerHTML=top()+`<div class="t-body">${lero('reporter','g')}<h2 style="font-size:34px;margin-bottom:16px">Bora treinar a fala com o Lero</h2><p>Ouça a frase, toque em <b>Falar</b> e leia em voz alta. O site mostra quais palavras ele entendeu e dá dicas para as outras.</p><p>Na primeira vez, o navegador pede para usar o microfone. Toque em <b>Permitir</b>.</p><p>Para entender a fala, o navegador pode enviar o áudio a um servidor dele, como o do Google ou o da Apple. Este site não grava nem guarda a sua voz.</p><button class="t-next" data-a="ok">Entendi, começar</button></div>`;return}
  dlg.innerHTML=top()+`<div class="t-body"><p class="t-say">Leia em voz alta:</p><p class="t-frase" lang="en">${words()}</p><p class="t-mini">Toque em uma palavra para ouvir só ela.</p>
 <div class="t-row"><button data-a="play">Ouvir a frase</button><button data-a="slow">Ouvir devagar</button></div>
 <button id="t-falar" data-a="falar">Falar</button><p id="t-vivo" aria-live="polite"></p>
@@ -175,7 +175,8 @@ function draw(){
  dlg.scrollTop=0}
 const CP='<p><button data-a="copy">Copiar o link</button></p>';
 const where=l=>{const t=IOS?'abra esta página no Safari.':'abra esta página no Chrome.';return l?t:t[0].toUpperCase()+t.slice(1)};
-const box=(c,h,b)=>`<div class="t-res ${c}"><h3>${h}</h3>${b}</div>`;
+const lero=(n,c='')=>`<img class="t-lero ${c}" src="lero/${n}.webp" alt="">`;
+const box=(c,h,b,l)=>`<div class="t-res ${c}">${l?lero(l):''}<h3>${h}</h3>${b}</div>`;
 function hush(){run++;timers.forEach(clearTimeout);timers=[];if(rec){const r=rec;rec=null;try{r.abort()}catch{}}btn(false)}
 function btn(on){const b=dlg?.querySelector('#t-falar');if(!b)return;b.classList.toggle('rec',on);b.textContent=on?'Parar':tries?'Tentar de novo':'Falar'}
 // Junta os resultados sem repetir (o Android às vezes manda a mesma fala duas vezes)
@@ -207,10 +208,10 @@ function result(h){
  b[k]=Math.max(b[k]||0,r.score);store.set('treino-'+P.slug,b);
  $('.t-frase').innerHTML=words(r);
  const nome=nm?'<p>Nome próprio em cinza não conta, porque o navegador costuma errar nomes.</p>':'';
- if(!bad.length)$('#t-res').innerHTML=box('good','Certo!',`<p>O site entendeu todas as palavras.</p>${nome}`);
+ if(!bad.length)$('#t-res').innerHTML=box('good','Certo!',`<p>O site entendeu todas as palavras.</p>${nome}`,'viva');
  else{const n=bad.length,many=r.score<50;
   $('#t-res').innerHTML=box('bad',many?'Vamos tentar de novo':`Quase! Você errou ${n===1?'uma palavra':n+' palavras'}`,
-   `<p>A frase é: <b lang="en">${esc(list[si])}</b></p><p>Eu entendi: <span lang="en">${esc(h)}</span></p><p class="t-re"><button data-a="play">Ouvir a frase inteira</button><button data-a="slow">Devagar</button></p>${nome}${tries>=3?'<p>O navegador também pode ter se enganado. Se você acha que falou bem, siga em frente.</p>':''}${many?'<p>Ouça a frase devagar e leia de novo, sem pressa.</p>':`<ul>${bad.slice(0,3).map(x=>{const t=tip(x.t,x.h);return`<li><b lang="en">${esc(x.key)}</b>: ${x.h?`entendi <span lang="en">“${esc(x.h)}”</span>.`:'não ouvi esta palavra.'}${t?`<br>Dica: ${esc(t)}`:x.h?'<br>Ouça devagar e repita.':''}<br><button data-a="word" data-w="${esc(x.key)}">Ouvir “${esc(x.key)}”</button></li>`}).join('')}</ul>${n>3?'<p>As outras palavras estão em vermelho na frase.</p>':''}`}`);
+   `<p>A frase é: <b lang="en">${esc(list[si])}</b></p><p>Eu entendi: <span lang="en">${esc(h)}</span></p><p class="t-re"><button data-a="play">Ouvir a frase inteira</button><button data-a="slow">Devagar</button></p>${nome}${tries>=3?'<p>O navegador também pode ter se enganado. Se você acha que falou bem, siga em frente.</p>':''}${many?'<p>Ouça a frase devagar e leia de novo, sem pressa.</p>':`<ul>${bad.slice(0,3).map(x=>{const t=tip(x.t,x.h);return`<li><b lang="en">${esc(x.key)}</b>: ${x.h?`entendi <span lang="en">“${esc(x.h)}”</span>.`:'não ouvi esta palavra.'}${t?`<br>Dica: ${esc(t)}`:x.h?'<br>Ouça devagar e repita.':''}<br><button data-a="word" data-w="${esc(x.key)}">Ouvir “${esc(x.key)}”</button></li>`}).join('')}</ul>${n>3?'<p>As outras palavras estão em vermelho na frase.</p>':''}`}`,'forca');
   if(voice)correct()}
  const nx=$('.t-next');nx.textContent='Próxima frase';nx.classList.toggle('alt',bad.length>0);
  dlg.querySelector('#t-falar').scrollIntoView({block:'center'})}
@@ -222,7 +223,7 @@ function next(){hush();quiet();
  if(si+1<list.length){si++;draw();return}
  const b=best(),sc=list.map((_,j)=>b[pi+'.'+j]),ok=sc.filter(x=>x>=80).length;
  si=list.length;const more=pi+1<P.paragraphs.length;
- dlg.innerHTML=top()+`<div class="t-body"><h2 style="font-size:36px;margin-bottom:14px">Parágrafo terminado</h2><p style="font-size:19px">${SR?`Você foi bem em <b>${ok} de ${list.length}</b> ${list.length===1?'frase':'frases'} deste parágrafo.`:'Você passou por todas as frases deste parágrafo.'}</p><div class="t-row">${more?'<button data-a="np" style="background:var(--c);color:#0c0c0c">Próximo parágrafo</button>':''}<button data-a="again">Repetir este</button><button data-a="x">Voltar ao texto</button></div></div>`;
+ dlg.innerHTML=top()+`<div class="t-body">${lero(ok*2>=list.length||!SR?'viva':'forca','g')}<h2 style="font-size:36px;margin-bottom:14px">Parágrafo terminado</h2><p style="font-size:19px">${SR?`Você foi bem em <b>${ok} de ${list.length}</b> ${list.length===1?'frase':'frases'} deste parágrafo.`:'Você passou por todas as frases deste parágrafo.'}</p><div class="t-row">${more?'<button data-a="np" style="background:var(--c);color:#0c0c0c">Próximo parágrafo</button>':''}<button data-a="again">Repetir este</button><button data-a="x">Voltar ao texto</button></div></div>`;
  const np=$('[data-a=np]');if(np)np.onclick=()=>{pi++;si=0;draw()};dlg.scrollTop=0}
 return{open,audio,compare,tip,findNames,split}
 })();
