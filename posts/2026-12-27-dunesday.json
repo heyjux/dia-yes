@@ -2,567 +2,749 @@
  "slug": "2026-12-27-dunesday",
  "date": "2026-12-27",
  "topic": "Cinema",
- "level": "A2",
+ "level": "A1",
  "title": "Two big movies, one crazy weekend",
  "titlePt": "Dois filmes grandes, um fim de semana maluco",
  "summary": "Vingadores e Duna chegaram aos cinemas quase juntos. Os fãs deram um nome para isso: Dunesday.",
  "paragraphs": [
   {
-   "en": "Do you like the cinema? This December was a very good month for movie fans. Two giant movies arrived at almost the same time. The first movie is Avengers: Doomsday. The second movie is Dune: Part Three. In the United States, both movies opened on Friday, December 18.",
-   "pt": "Você gosta de cinema? Este dezembro foi um mês muito bom para os fãs de filmes. Dois filmes gigantes chegaram quase ao mesmo tempo. O primeiro filme é Vingadores: Doutor Destino. O segundo filme é Duna: Parte Três. Nos Estados Unidos, os dois filmes estrearam na sexta-feira, 18 de dezembro.",
-   "t": 3.84,
+   "en": "Do you like movies? I love movies! December is a good month for movie fans. Two big movies are at the cinema now. The first movie is Avengers: Doomsday. The second movie is Dune: Part Three. In the United States, they opened on the same day. It was Friday, December 18.",
+   "pt": "Você gosta de filmes? Eu adoro filmes! Dezembro é um mês bom para os fãs de cinema. Dois filmes grandes estão no cinema agora. O primeiro filme é Vingadores: Doutor Destino. O segundo filme é Duna: Parte Três. Nos Estados Unidos, eles estrearam no mesmo dia. Foi na sexta-feira, 18 de dezembro.",
+   "t": 3.87,
    "s": [
     [
-     3.95,
-     5.24
+     3.87,
+     5.32
     ],
     [
-     5.94,
-     9.5
+     5.87,
+     7.36
     ],
     [
-     10.16,
-     13.91
+     7.91,
+     10.81
     ],
     [
-     14.6,
-     17.48
+     11.36,
+     13.92
     ],
     [
-     18.2,
-     20.72
+     14.47,
+     17.69
     ],
     [
-     21.38,
-     26.4
+     18.24,
+     20.95
+    ],
+    [
+     21.5,
+     24.89
+    ],
+    [
+     25.44,
+     27.98
     ]
    ]
   },
   {
-   "en": "Usually, big movies do not open on the same day. Movie companies are afraid of this. They think: people have money for only one ticket. But this time, the two movies did not move. And the fans loved it! Many people wanted to see both.",
-   "pt": "Normalmente, filmes grandes não estreiam no mesmo dia. As empresas de cinema têm medo disso. Elas pensam: as pessoas têm dinheiro para apenas um ingresso. Mas, desta vez, os dois filmes não mudaram de data. E os fãs adoraram! Muitas pessoas queriam ver os dois.",
-   "t": 27.51,
+   "en": "This is not normal. Big movies usually open on different days. Why? Because a ticket costs money. You buy a ticket to see a movie. Many people buy only one ticket. But this time, the two movies opened together. And the fans were very happy! Many fans wanted to see the two movies.",
+   "pt": "Isso não é normal. Filmes grandes geralmente estreiam em dias diferentes. Por quê? Porque um ingresso custa dinheiro. Você compra um ingresso para ver um filme. Muitas pessoas compram só um ingresso. Mas, desta vez, os dois filmes estrearam juntos. E os fãs ficaram muito felizes! Muitos fãs queriam ver os dois filmes.",
+   "t": 29.03,
    "s": [
     [
-     27.57,
-     31.11
+     29.03,
+     30.65
     ],
     [
-     31.76,
-     34.1
+     31.2,
+     34.51
     ],
     [
-     34.74,
-     37.91
+     35.06,
+     35.96
     ],
     [
-     38.6,
-     41.47
+     36.51,
+     38.6
     ],
     [
-     42.16,
-     43.66
+     39.15,
+     41.41
     ],
     [
-     44.37,
-     46.37
+     41.96,
+     44.52
+    ],
+    [
+     45.07,
+     48.29
+    ],
+    [
+     48.84,
+     50.87
+    ],
+    [
+     51.42,
+     54.06
     ]
    ]
   },
   {
    "h": "What is Dunesday?",
    "hPt": "O que é Dunesday?",
-   "en": "The fans gave this day a funny name. They called it Dunesday. It is a mix of two words: Dune and Doomsday. In English, doomsday means the last day of the world. It is a scary word, but Dunesday was a happy day. It was like a party at the cinema.",
-   "pt": "Os fãs deram um nome engraçado a esse dia. Eles o chamaram de Dunesday. É uma mistura de duas palavras: Dune e Doomsday. Em inglês, doomsday significa o último dia do mundo. É uma palavra assustadora, mas o Dunesday foi um dia feliz. Foi como uma festa no cinema.",
-   "t": 47.48,
+   "en": "The fans have a funny name for this day. The name is Dunesday. It is two words together: Dune and Doomsday. Doomsday is the last day of the world. It is a scary word. Scary things make you afraid. But Dunesday was not scary. It was a happy day. It was a party at the cinema!",
+   "pt": "Os fãs têm um nome engraçado para esse dia. O nome é Dunesday. São duas palavras juntas: Dune e Doomsday. Doomsday é o último dia do mundo. É uma palavra assustadora. Coisas assustadoras deixam você com medo. Mas o Dunesday não foi assustador. Foi um dia feliz. Foi uma festa no cinema!",
+   "t": 55.11,
    "hs": [
-    47.53,
-    48.81
+    55.11,
+    56.61
    ],
    "s": [
     [
-     49.56,
-     51.9
+     57.16,
+     59.84
     ],
     [
-     52.67,
-     54.2
+     60.39,
+     62.33
     ],
     [
-     54.93,
-     58.0
+     62.88,
+     66.0
     ],
     [
-     58.73,
-     62.02
+     66.55,
+     69.09
     ],
     [
-     62.68,
-     66.3
+     69.64,
+     71.24
     ],
     [
-     67.03,
-     68.95
+     71.79,
+     73.9
+    ],
+    [
+     74.45,
+     76.6
+    ],
+    [
+     77.15,
+     78.69
+    ],
+    [
+     79.24,
+     81.33
     ]
    ]
   },
   {
-   "en": "This idea is not new. Do you remember July 2023? Two very different movies opened on the same day: Barbie and Oppenheimer. One was pink and funny. The other was dark and serious. The fans called it Barbenheimer. Many people wore pink clothes and watched the two movies on the same day.",
-   "pt": "Essa ideia não é nova. Você se lembra de julho de 2023? Dois filmes muito diferentes estrearam no mesmo dia: Barbie e Oppenheimer. Um era rosa e engraçado. O outro era sombrio e sério. Os fãs chamaram isso de Barbenheimer. Muitas pessoas usaram roupas cor-de-rosa e assistiram aos dois filmes no mesmo dia.",
-   "t": 70.13,
+   "en": "This idea is not new. Do you remember July 2023? Two movies opened on the same day. They were Barbie and Oppenheimer. Barbie was pink and funny. Oppenheimer was dark and serious. The fans had a name for that day too. The name was Barbenheimer. Many people had pink clothes that day. And they saw the two movies!",
+   "pt": "Essa ideia não é nova. Você se lembra de julho de 2023? Dois filmes estrearam no mesmo dia. Eram Barbie e Oppenheimer. Barbie era rosa e engraçado. Oppenheimer era sombrio e sério. Os fãs também tinham um nome para aquele dia. O nome era Barbenheimer. Muitas pessoas estavam com roupas cor-de-rosa naquele dia. E elas viram os dois filmes!",
+   "t": 82.38,
    "s": [
     [
-     70.18,
-     71.85
+     82.38,
+     84.24
     ],
     [
-     72.59,
-     75.48
+     84.79,
+     87.84
     ],
     [
-     76.18,
-     81.31
+     88.39,
+     90.78
     ],
     [
-     82.04,
-     83.67
+     91.33,
+     93.61
     ],
     [
-     84.37,
-     86.4
+     94.16,
+     96.06
     ],
     [
-     87.14,
-     89.16
+     96.61,
+     99.19
     ],
     [
-     89.89,
-     94.6
+     99.74,
+     102.21
+    ],
+    [
+     102.76,
+     104.88
+    ],
+    [
+     105.43,
+     108.07
+    ],
+    [
+     108.62,
+     110.56
     ]
    ]
   },
   {
-   "en": "Now it happened again. A man in the United States talked to a news agency. He is twenty-eight years old, and he is a salesman. He had a simple plan: watch Dune and Doomsday on the same day. He said that he loves to see two big movies. That is a lot of hours in a chair! I hope he had good popcorn.",
-   "pt": "Agora aconteceu de novo. Um homem nos Estados Unidos conversou com uma agência de notícias. Ele tem vinte e oito anos e é vendedor. Ele tinha um plano simples: assistir a Duna e Doutor Destino no mesmo dia. Ele disse que adora ver dois filmes grandes. São muitas horas em uma cadeira! Espero que a pipoca dele estivesse boa.",
-   "t": 95.73,
+   "en": "Now it is the same thing again. One fan talked to the news. He is from the United States. He is 28 years old. He is a salesman. A salesman sells things. His plan was very simple. First one movie, then the other movie. Two movies in one day! That is a lot of time in a chair. And a lot of popcorn!",
+   "pt": "Agora é a mesma coisa de novo. Um fã conversou com a imprensa. Ele é dos Estados Unidos. Ele tem 28 anos. Ele é vendedor. Um vendedor vende coisas. O plano dele era muito simples. Primeiro um filme, depois o outro filme. Dois filmes em um dia! É muito tempo em uma cadeira. E muita pipoca!",
+   "t": 111.61,
    "s": [
     [
-     95.78,
-     97.26
+     111.61,
+     113.73
     ],
     [
-     97.99,
-     101.46
+     114.28,
+     116.17
     ],
     [
-     102.15,
-     105.47
+     116.72,
+     118.71
     ],
     [
-     106.16,
-     110.38
+     119.26,
+     121.18
     ],
     [
-     111.06,
-     113.87
+     121.73,
+     123.2
     ],
     [
-     114.64,
-     116.65
+     123.75,
+     125.67
     ],
     [
-     117.39,
-     119.25
+     126.22,
+     128.2
+    ],
+    [
+     128.75,
+     131.44
+    ],
+    [
+     131.99,
+     133.7
+    ],
+    [
+     134.25,
+     136.38
+    ],
+    [
+     136.93,
+     138.7
     ]
    ]
   },
   {
-   "h": "The two movies",
-   "hPt": "Os dois filmes",
-   "en": "Let's talk about the movies. Don't worry, there are no spoilers here! Avengers: Doomsday is a superhero movie. It has many heroes in one story. The villain is Doctor Doom. The actor is Robert Downey Junior. You probably know his face. In the past, he was Iron Man, one of the most famous heroes in the world. Now he is back, but this time he is the bad guy.",
-   "pt": "Vamos falar sobre os filmes. Não se preocupe, aqui não tem spoilers! Vingadores: Doutor Destino é um filme de super-heróis. Ele tem muitos heróis em uma só história. O vilão é o Doutor Destino. O ator é Robert Downey Jr. Você provavelmente conhece o rosto dele. No passado, ele foi o Homem de Ferro, um dos heróis mais famosos do mundo. Agora ele voltou, mas desta vez ele é o cara mau.",
-   "t": 120.43,
+   "h": "The Avengers movie",
+   "hPt": "O filme dos Vingadores",
+   "en": "Let's talk about Avengers. Don't worry, I will not tell you the end! It is a movie about heroes. There are many heroes in this story. There is also a villain. A villain is the bad man in a story. His name is Doctor Doom. The actor is Robert Downey Junior. Do you know him? Before, he was Iron Man. Iron Man is a hero. Now the same actor is the villain!",
+   "pt": "Vamos falar sobre Vingadores. Não se preocupe, não vou contar o final! É um filme sobre heróis. Há muitos heróis nesta história. Também há um vilão. O vilão é o homem mau de uma história. O nome dele é Doutor Destino. O ator é Robert Downey Jr. Você o conhece? Antes, ele era o Homem de Ferro. O Homem de Ferro é um herói. Agora o mesmo ator é o vilão!",
+   "t": 139.75,
    "hs": [
-    120.48,
-    121.62
+    139.75,
+    141.4
    ],
    "s": [
     [
-     122.43,
-     124.07
+     141.95,
+     143.93
     ],
     [
-     124.83,
-     127.12
+     144.48,
+     147.04
     ],
     [
-     127.91,
-     131.04
+     147.59,
+     149.7
     ],
     [
-     131.78,
-     133.98
+     150.25,
+     152.53
     ],
     [
-     134.76,
-     136.61
+     153.08,
+     154.83
     ],
     [
-     137.34,
-     139.67
+     155.38,
+     158.11
     ],
     [
-     140.41,
-     142.19
+     158.66,
+     160.78
     ],
     [
-     142.9,
-     147.82
+     161.33,
+     163.91
     ],
     [
-     148.51,
-     151.7
+     164.46,
+     165.69
+    ],
+    [
+     166.24,
+     168.36
+    ],
+    [
+     168.91,
+     170.81
+    ],
+    [
+     171.36,
+     173.6
     ]
    ]
   },
   {
-   "en": "Dune: Part Three is different. It is a science fiction movie. The story is about Paul, a young man with a lot of power. He lives on a planet with a lot of sand and very little water. The director is Denis Villeneuve, from Canada. This is the last movie of his trilogy. The story happens seventeen years after the second movie. So Paul is older now, and his life is more difficult.",
-   "pt": "Duna: Parte Três é diferente. É um filme de ficção científica. A história é sobre Paul, um homem jovem com muito poder. Ele vive em um planeta com muita areia e muito pouca água. O diretor é Denis Villeneuve, do Canadá. Este é o último filme da trilogia dele. A história acontece dezessete anos depois do segundo filme. Então Paul está mais velho agora, e a vida dele é mais difícil.",
-   "t": 152.82,
-   "s": [
-    [
-     152.88,
-     154.89
-    ],
-    [
-     155.61,
-     157.46
-    ],
-    [
-     158.21,
-     162.11
-    ],
-    [
-     162.78,
-     166.66
-    ],
-    [
-     167.34,
-     170.37
-    ],
-    [
-     171.07,
-     173.67
-    ],
-    [
-     174.32,
-     178.19
-    ],
-    [
-     178.84,
-     182.64
-    ]
-   ]
-  },
-  {
-   "h": "Who won?",
-   "hPt": "Quem venceu?",
-   "en": "So, which movie won? If we talk about money, the answer is easy. Avengers won. In its first weekend, it made about 365 million dollars in the United States and Canada. This is a new record! The old record was from this year too. It was a Spider-Man movie, in July, with about 360 million dollars.",
-   "pt": "Então, qual filme venceu? Se falarmos de dinheiro, a resposta é fácil. Vingadores venceu. No primeiro fim de semana, ele fez cerca de 365 milhões de dólares nos Estados Unidos e no Canadá. É um novo recorde! O recorde antigo também era deste ano. Era de um filme do Homem-Aranha, em julho, com cerca de 360 milhões de dólares.",
-   "t": 183.77,
+   "h": "The Dune movie",
+   "hPt": "O filme Duna",
+   "en": "Dune is very different. It is a story about the future. The man in the story is Paul. Paul has a lot of power. He lives on a planet with a lot of sand. Sand is what you see at the beach. But there is no beach there. There is very little water. In this movie, Paul is older. His life is not easy. The director is Denis Villeneuve, from Canada. This is his last Dune movie.",
+   "pt": "Duna é muito diferente. É uma história sobre o futuro. O homem da história é Paul. Paul tem muito poder. Ele vive em um planeta com muita areia. Areia é o que você vê na praia. Mas não há praia lá. Há muito pouca água. Neste filme, Paul está mais velho. A vida dele não é fácil. O diretor é Denis Villeneuve, do Canadá. Este é o último filme Duna dele.",
+   "t": 174.65,
    "hs": [
-    183.81,
-    184.55
+    174.65,
+    175.88
    ],
    "s": [
     [
-     185.31,
-     186.87
+     176.43,
+     178.22
     ],
     [
-     187.63,
-     190.69
+     178.77,
+     181.1
     ],
     [
-     191.36,
-     192.56
+     181.65,
+     183.59
     ],
     [
-     193.34,
-     200.95
+     184.14,
+     186.08
     ],
     [
-     201.62,
-     203.05
+     186.63,
+     189.26
     ],
     [
-     203.78,
-     206.28
+     189.81,
+     191.9
     ],
     [
-     207.01,
-     212.93
+     192.45,
+     194.41
+    ],
+    [
+     194.96,
+     196.84
+    ],
+    [
+     197.39,
+     199.76
+    ],
+    [
+     200.31,
+     202.35
+    ],
+    [
+     202.9,
+     206.23
+    ],
+    [
+     206.78,
+     208.94
     ]
    ]
   },
   {
-   "en": "In the whole world, Avengers made about 975 million dollars in its first days. That is a lot of money, but it is not the world record. The world record is still from 2019. That movie was Avengers: Endgame. It made about 1.2 billion dollars in its first weekend.",
-   "pt": "No mundo inteiro, Vingadores fez cerca de 975 milhões de dólares nos primeiros dias. É muito dinheiro, mas não é o recorde mundial. O recorde mundial ainda é de 2019. Aquele filme foi Vingadores: Ultimato. Ele fez cerca de 1,2 bilhão de dólares no primeiro fim de semana.",
-   "t": 214.03,
-   "s": [
-    [
-     214.06,
-     221.12
-    ],
-    [
-     221.77,
-     225.28
-    ],
-    [
-     225.98,
-     229.25
-    ],
-    [
-     229.93,
-     232.57
-    ],
-    [
-     233.3,
-     237.32
-    ]
-   ]
-  },
-  {
-   "en": "Dune was smaller. It made about 78 million dollars in the United States and Canada, and about 181 million dollars in the world. But this is not a bad number. Dune also had something special. In the United States, it had all the IMAX screens. These screens are very, very big. Many fans paid more to see the sand and the sky on a giant screen.",
-   "pt": "Duna foi menor. Ele fez cerca de 78 milhões de dólares nos Estados Unidos e no Canadá, e cerca de 181 milhões de dólares no mundo. Mas não é um número ruim. Duna também tinha algo especial. Nos Estados Unidos, ele ficou com todas as telas IMAX. Essas telas são muito, muito grandes. Muitos fãs pagaram mais para ver a areia e o céu em uma tela gigante.",
-   "t": 238.45,
-   "s": [
-    [
-     238.47,
-     239.66
-    ],
-    [
-     240.49,
-     249.42
-    ],
-    [
-     250.11,
-     252.05
-    ],
-    [
-     252.76,
-     254.84
-    ],
-    [
-     255.57,
-     258.8
-    ],
-    [
-     259.53,
-     261.72
-    ],
-    [
-     262.44,
-     267.2
-    ]
-   ]
-  },
-  {
-   "h": "Money is not everything",
-   "hPt": "Dinheiro não é tudo",
-   "en": "But money is not everything. Did people like the movies? Here, the answer changes. Many critics did not like Avengers. A critic is a person who watches movies and writes about them. For the critics, Dune was the better movie. The public liked Dune more too. In the United States, a company asks people about a movie when they leave the cinema. They gave Dune an A minus. They gave Avengers a B.",
-   "pt": "Mas dinheiro não é tudo. As pessoas gostaram dos filmes? Aqui, a resposta muda. Muitos críticos não gostaram de Vingadores. Um crítico é uma pessoa que assiste a filmes e escreve sobre eles. Para os críticos, Duna foi o filme melhor. O público também gostou mais de Duna. Nos Estados Unidos, uma empresa pergunta às pessoas sobre o filme quando elas saem do cinema. Elas deram um A menos para Duna. Deram um B para Vingadores.",
-   "t": 268.31,
+   "h": "Who is number one?",
+   "hPt": "Quem é o número um?",
+   "en": "Which movie made more money? The answer is easy. It is Avengers! Look at the first weekend. A weekend is Saturday and Sunday. For movies, Friday is in the weekend too. Avengers made about 365 million dollars. That is only in the United States and Canada. It is a new record! A record is the biggest number of all time.",
+   "pt": "Qual filme fez mais dinheiro? A resposta é fácil. É Vingadores! Veja o primeiro fim de semana. O fim de semana é sábado e domingo. Para os filmes, a sexta-feira também entra no fim de semana. Vingadores fez cerca de 365 milhões de dólares. Isso é só nos Estados Unidos e no Canadá. É um novo recorde! Um recorde é o maior número de todos os tempos.",
+   "t": 209.99,
    "hs": [
-    268.36,
-    270.21
+    209.99,
+    211.42
    ],
    "s": [
     [
-     270.9,
-     272.94
+     211.97,
+     213.82
     ],
     [
-     273.64,
-     275.37
+     214.37,
+     216.01
     ],
     [
-     276.1,
-     278.02
+     216.56,
+     218.12
     ],
     [
-     278.76,
-     281.21
+     218.67,
+     220.51
     ],
     [
-     281.92,
-     286.19
+     221.06,
+     223.47
     ],
     [
-     286.86,
-     289.32
+     224.02,
+     226.96
     ],
     [
-     290.07,
-     292.05
+     227.51,
+     231.97
     ],
     [
-     292.74,
-     298.24
+     232.52,
+     235.55
     ],
     [
-     298.95,
-     300.72
+     236.1,
+     237.68
     ],
     [
-     301.47,
-     303.22
+     238.23,
+     241.32
     ]
    ]
   },
   {
-   "en": "So maybe we have two winners. Avengers sold more tickets. Dune got better grades. It is like school: one student is very popular, and the other student does better on the test.",
-   "pt": "Então talvez tenhamos dois vencedores. Vingadores vendeu mais ingressos. Duna tirou notas melhores. É como na escola: um aluno é muito popular, e o outro aluno vai melhor na prova.",
-   "t": 304.36,
+   "en": "And in the world? Avengers made about 975 million dollars. That is a lot of money! But it is not the world record. The world record is from 2019. It is from an old Avengers movie. The name is Avengers: Endgame. It made about 1.2 billion dollars. And it was only the first weekend!",
+   "pt": "E no mundo? Vingadores fez cerca de 975 milhões de dólares. É muito dinheiro! Mas não é o recorde mundial. O recorde mundial é de 2019. É de um filme antigo dos Vingadores. O nome é Vingadores: Ultimato. Ele fez cerca de 1,2 bilhão de dólares. E foi só o primeiro fim de semana!",
+   "t": 242.37,
    "s": [
     [
-     304.42,
-     306.15
+     242.37,
+     243.63
     ],
     [
-     306.94,
-     308.9
+     244.18,
+     248.77
     ],
     [
-     309.59,
-     311.17
+     249.32,
+     251.02
     ],
     [
-     311.88,
-     318.48
+     251.57,
+     253.86
+    ],
+    [
+     254.41,
+     257.65
+    ],
+    [
+     258.2,
+     260.67
+    ],
+    [
+     261.22,
+     263.97
+    ],
+    [
+     264.52,
+     267.38
+    ],
+    [
+     267.93,
+     270.22
+    ]
+   ]
+  },
+  {
+   "en": "Dune is number two. It made about 181 million dollars in the world. That is a good number too. And Dune had some very big screens. Your phone has a small screen. Your TV has a big screen. But an IMAX screen is very, very big! In the United States, Dune had all the IMAX screens. The sand looks beautiful there.",
+   "pt": "Duna é o número dois. Ele fez cerca de 181 milhões de dólares no mundo. É um número bom também. E Duna tinha algumas telas muito grandes. O seu celular tem uma tela pequena. A sua TV tem uma tela grande. Mas uma tela IMAX é muito, muito grande! Nos Estados Unidos, Duna ficou com todas as telas IMAX. A areia fica linda lá.",
+   "t": 271.27,
+   "s": [
+    [
+     271.27,
+     272.87
+    ],
+    [
+     273.42,
+     277.55
+    ],
+    [
+     278.1,
+     279.9
+    ],
+    [
+     280.45,
+     283.01
+    ],
+    [
+     283.56,
+     285.67
+    ],
+    [
+     286.22,
+     288.35
+    ],
+    [
+     288.9,
+     291.63
+    ],
+    [
+     292.18,
+     295.87
+    ],
+    [
+     296.42,
+     298.47
+    ]
+   ]
+  },
+  {
+   "h": "Which movie is better?",
+   "hPt": "Qual filme é melhor?",
+   "en": "Money is not everything. Do people like the movies? Now the answer is different. Some people write about movies for work. Many of them did not like Avengers. They like Dune more. And the fans? In the United States, fans give grades to movies. It is like school. A is very good. Dune has an A minus. Avengers has a B. So the fans like Dune more too!",
+   "pt": "Dinheiro não é tudo. As pessoas gostam dos filmes? Agora a resposta é diferente. Algumas pessoas escrevem sobre filmes como trabalho. Muitas delas não gostaram de Vingadores. Elas gostam mais de Duna. E os fãs? Nos Estados Unidos, os fãs dão notas aos filmes. É como na escola. A é muito bom. Duna tem um A menos. Vingadores tem um B. Então os fãs também gostam mais de Duna!",
+   "t": 299.52,
+   "hs": [
+    299.52,
+    301.23
+   ],
+   "s": [
+    [
+     301.78,
+     303.83
+    ],
+    [
+     304.38,
+     306.25
+    ],
+    [
+     306.8,
+     308.81
+    ],
+    [
+     309.36,
+     312.22
+    ],
+    [
+     312.77,
+     315.52
+    ],
+    [
+     316.07,
+     317.65
+    ],
+    [
+     318.2,
+     319.39
+    ],
+    [
+     319.94,
+     323.65
+    ],
+    [
+     324.2,
+     325.68
+    ],
+    [
+     326.23,
+     327.68
+    ],
+    [
+     328.23,
+     329.93
+    ],
+    [
+     330.48,
+     332.32
+    ],
+    [
+     332.87,
+     335.07
+    ]
+   ]
+  },
+  {
+   "en": "So we have two winners. Avengers has more money. Dune has better grades. Think about two students at school. One student has many friends. The other student has good grades. Who is the winner? You decide!",
+   "pt": "Então temos dois vencedores. Vingadores tem mais dinheiro. Duna tem notas melhores. Pense em dois alunos na escola. Um aluno tem muitos amigos. O outro aluno tem notas boas. Quem é o vencedor? Você decide!",
+   "t": 336.12,
+   "s": [
+    [
+     336.12,
+     337.76
+    ],
+    [
+     338.31,
+     340.36
+    ],
+    [
+     340.91,
+     342.74
+    ],
+    [
+     343.29,
+     345.55
+    ],
+    [
+     346.1,
+     348.3
+    ],
+    [
+     348.85,
+     351.26
+    ],
+    [
+     351.81,
+     353.18
+    ],
+    [
+     353.73,
+     354.9
     ]
    ]
   },
   {
    "h": "And in Brazil?",
    "hPt": "E no Brasil?",
-   "en": "What about Brazil? Brazilian fans did not wait for Friday. Avengers opened here on Wednesday, December 16. Dune opened one day later. And the cinemas were full! From Thursday to Sunday, more than four million people in Brazil watched Avengers. The movie made about 114 million reais in those four days. It was the biggest opening in the history of Brazilian cinemas. Dune was in second place, with about 9 million reais.",
-   "pt": "E o Brasil? Os fãs brasileiros não esperaram até sexta-feira. Vingadores estreou aqui na quarta-feira, 16 de dezembro. Duna estreou um dia depois. E os cinemas ficaram cheios! De quinta a domingo, mais de quatro milhões de pessoas no Brasil assistiram a Vingadores. O filme fez cerca de 114 milhões de reais nesses quatro dias. Foi a maior estreia da história dos cinemas brasileiros. Duna ficou em segundo lugar, com cerca de 9 milhões de reais.",
-   "t": 319.59,
+   "en": "In Brazil, the movies opened before Friday. Avengers opened on Wednesday, December 16. Dune opened on Thursday, December 17. And the cinemas were full! More than four million people saw Avengers here. That was in only four days. The movie made about 114 million reais. It is a new record in Brazil! Dune is number two here. It made about 9 million reais.",
+   "pt": "No Brasil, os filmes estrearam antes de sexta-feira. Vingadores estreou na quarta-feira, 16 de dezembro. Duna estreou na quinta-feira, 17 de dezembro. E os cinemas estavam cheios! Mais de quatro milhões de pessoas viram Vingadores aqui. Isso foi em apenas quatro dias. O filme fez cerca de 114 milhões de reais. É um novo recorde no Brasil! Duna é o número dois aqui. Ele fez cerca de 9 milhões de reais.",
+   "t": 355.95,
    "hs": [
-    319.61,
-    320.75
+    355.95,
+    357.27
    ],
    "s": [
     [
-     321.57,
-     322.84
+     357.82,
+     361.26
     ],
     [
-     323.58,
-     326.5
+     361.81,
+     365.43
     ],
     [
-     327.23,
-     330.87
+     365.98,
+     369.38
     ],
     [
-     331.53,
-     333.46
+     369.93,
+     371.7
     ],
     [
-     334.22,
-     335.72
+     372.25,
+     375.68
     ],
     [
-     336.44,
-     342.2
+     376.23,
+     378.26
     ],
     [
-     342.84,
-     347.79
+     378.81,
+     382.5
     ],
     [
-     348.45,
-     352.59
+     383.05,
+     385.2
     ],
     [
-     353.23,
-     357.22
+     385.75,
+     387.63
+    ],
+    [
+     388.18,
+     390.53
     ]
    ]
   },
   {
-   "en": "Why do people still go to the cinema? At home, we have a sofa, a phone, and many movies to choose from. It is cheap and easy. But the cinema is different. The lights go out. The sound is loud. You laugh with people you don't know. When something big happens, everybody screams together. You cannot have this feeling alone at home.",
-   "pt": "Por que as pessoas ainda vão ao cinema? Em casa, temos um sofá, um celular e muitos filmes para escolher. É barato e fácil. Mas o cinema é diferente. As luzes se apagam. O som é alto. Você ri com pessoas que não conhece. Quando algo grande acontece, todo mundo grita junto. Você não consegue ter essa sensação sozinho em casa.",
-   "t": 358.31,
+   "en": "Why do people go to the cinema? At home, we have a sofa and a TV. It is cheap and easy. But the cinema is different. The room is dark. The sound is loud. A loud sound is a big sound. You laugh, and other people laugh with you. You are not alone. It is a good feeling!",
+   "pt": "Por que as pessoas vão ao cinema? Em casa, temos um sofá e uma TV. É barato e fácil. Mas o cinema é diferente. A sala é escura. O som é alto. Um som alto é um som grande. Você ri, e outras pessoas riem com você. Você não está sozinho. É uma sensação boa!",
+   "t": 391.58,
    "s": [
     [
-     358.42,
-     360.7
+     391.58,
+     393.8
     ],
     [
-     361.48,
-     366.2
+     394.35,
+     397.23
     ],
     [
-     366.92,
-     368.49
+     397.78,
+     399.57
     ],
     [
-     369.2,
-     371.0
+     400.12,
+     402.12
     ],
     [
-     371.72,
-     373.0
+     402.67,
+     404.19
     ],
     [
-     373.73,
-     375.08
+     404.74,
+     406.29
     ],
     [
-     375.84,
-     377.8
+     406.84,
+     409.15
     ],
     [
-     378.51,
-     382.12
+     409.7,
+     412.26
     ],
     [
-     382.82,
-     385.15
+     412.81,
+     414.2
+    ],
+    [
+     414.75,
+     416.39
     ]
    ]
   },
   {
-   "en": "Now it is your turn. The year is almost over, and maybe you have some free time. Call a friend, buy some popcorn, and choose your movie. Here is a good idea for your English: watch the movie with the original sound and with subtitles in Portuguese. Try to hear five words that you know. Then tell your friends: which movie is your favorite, and why?",
-   "pt": "Agora é a sua vez. O ano está quase no fim, e talvez você tenha um tempo livre. Chame um amigo, compre pipoca e escolha o seu filme. Aqui vai uma boa ideia para o seu inglês: assista ao filme com o som original e com legendas em português. Tente ouvir cinco palavras que você conhece. Depois conte aos seus amigos: qual filme é o seu favorito, e por quê?",
-   "t": 386.31,
+   "en": "Now it is your turn! Call a friend and buy some popcorn. Then choose your movie. I have an idea for your English. Listen to the movie in English. Read the subtitles in Portuguese. Subtitles are the words on the screen. Can you hear five words? Try it! And tell me: what is your favorite movie?",
+   "pt": "Agora é a sua vez! Chame um amigo e compre pipoca. Depois escolha o seu filme. Tenho uma ideia para o seu inglês. Escute o filme em inglês. Leia as legendas em português. Legendas são as palavras na tela. Você consegue ouvir cinco palavras? Tente! E me conte: qual é o seu filme favorito?",
+   "t": 417.44,
    "s": [
     [
-     386.35,
-     387.72
+     417.44,
+     419.04
     ],
     [
-     388.45,
-     392.23
+     419.59,
+     422.3
     ],
     [
-     392.96,
-     396.25
+     422.85,
+     424.43
     ],
     [
-     396.96,
-     405.18
+     424.98,
+     427.24
     ],
     [
-     405.85,
-     408.03
+     427.79,
+     429.98
     ],
     [
-     408.79,
-     412.56
+     430.53,
+     433.18
+    ],
+    [
+     433.73,
+     436.29
+    ],
+    [
+     436.84,
+     438.61
+    ],
+    [
+     439.16,
+     440.18
+    ],
+    [
+     440.73,
+     443.61
     ]
    ]
   }
@@ -571,12 +753,12 @@
   {
    "en": "ticket",
    "pt": "ingresso",
-   "ex": "I bought a ticket for the movie."
+   "ex": "I have a ticket for the movie."
   },
   {
    "en": "scary",
    "pt": "assustador",
-   "ex": "That movie is very scary."
+   "ex": "This movie is scary."
   },
   {
    "en": "salesman",
@@ -586,52 +768,52 @@
   {
    "en": "villain",
    "pt": "vilão",
-   "ex": "The villain has a black mask."
+   "ex": "The villain has a black hat."
   },
   {
    "en": "sand",
    "pt": "areia",
-   "ex": "There is sand in my shoes."
+   "ex": "The sand is hot today."
   },
   {
    "en": "weekend",
    "pt": "fim de semana",
-   "ex": "I sleep more on the weekend."
+   "ex": "I sleep a lot on the weekend."
   },
   {
-   "en": "screens",
-   "pt": "telas",
-   "ex": "The two screens are on."
+   "en": "screen",
+   "pt": "tela",
+   "ex": "My phone has a small screen."
   },
   {
    "en": "grades",
    "pt": "notas (da escola)",
-   "ex": "She has good grades in English."
+   "ex": "She has good grades."
   },
   {
    "en": "loud",
    "pt": "alto (som)",
-   "ex": "The music is too loud."
+   "ex": "The music is very loud."
   },
   {
    "en": "subtitles",
    "pt": "legendas",
-   "ex": "I watch series with subtitles."
+   "ex": "I read the subtitles."
   }
  ],
  "quiz": [
   {
    "q": "What is Dunesday?",
    "o": [
-    "The name of a new movie",
-    "A mix of the words Dune and Doomsday",
+    "A new movie",
+    "Two words together: Dune and Doomsday",
     "A day with no movies"
    ],
    "a": 1,
    "why": "Os fãs juntaram os nomes dos dois filmes."
   },
   {
-   "q": "Who does Robert Downey Junior play in the new Avengers movie?",
+   "q": "Who is Robert Downey Junior in the new movie?",
    "o": [
     "Iron Man",
     "Paul",
@@ -643,22 +825,22 @@
   {
    "q": "Which movie made more money?",
    "o": [
-    "Avengers: Doomsday",
-    "Dune: Part Three",
+    "Avengers",
+    "Dune",
     "They made the same"
    ],
    "a": 0,
-   "why": "Vingadores fez cerca de 365 milhões de dólares nos EUA e Canadá; Duna, cerca de 78 milhões."
+   "why": "No mundo, Vingadores fez cerca de 975 milhões de dólares; Duna, cerca de 181 milhões."
   },
   {
-   "q": "Which movie did the critics like more?",
+   "q": "Which movie has better grades?",
    "o": [
-    "Avengers: Doomsday",
-    "Dune: Part Three",
-    "They did not like Dune or Avengers"
+    "Avengers",
+    "Dune",
+    "They have the same grades"
    ],
    "a": 1,
-   "why": "O texto diz: for the critics, Dune was the better movie."
+   "why": "Duna tem um A menos, e Vingadores tem um B."
   },
   {
    "q": "When did Avengers open in Brazil?",
@@ -705,7 +887,257 @@
    "u": "https://espacodopovo.com.br/vingadores-duna-3-mesma-semana-estreias-dezembro/"
   }
  ],
- "seconds": 414,
+ "seconds": 445,
  "audio": "audio/2026-12-27-dunesday.mp3",
- "wordCount": 877
+ "wordCount": 886,
+ "papo": {
+  "resumo": [
+   {
+    "en": "Two big movies opened on the same day: Avengers and Dune.",
+    "pt": "Dois filmes grandes estrearam no mesmo dia: Vingadores e Duna."
+   },
+   {
+    "en": "Avengers made more money, but Dune has better grades.",
+    "pt": "Vingadores fez mais dinheiro, mas Duna tem notas melhores."
+   },
+   {
+    "en": "In Brazil, more than four million people saw Avengers in four days.",
+    "pt": "No Brasil, mais de quatro milhões de pessoas viram Vingadores em quatro dias."
+   }
+  ],
+  "q": [
+   {
+    "en": "Do you like movies?",
+    "pt": "Você gosta de filmes?",
+    "o": [
+     {
+      "en": "Yes, I love movies!",
+      "pt": "Sim, eu adoro filmes!",
+      "r": "Me too! I love movies and popcorn.",
+      "rPt": "Eu também! Adoro filmes e pipoca.",
+      "k": [
+       "yes",
+       "love",
+       "like"
+      ]
+     },
+     {
+      "en": "I like movies a little.",
+      "pt": "Eu gosto um pouco de filmes.",
+      "r": "That is okay! A short movie is good too.",
+      "rPt": "Tudo bem! Um filme curto também é bom.",
+      "k": [
+       "a little",
+       "sometimes",
+       "so so"
+      ]
+     },
+     {
+      "en": "No, I don't like movies.",
+      "pt": "Não, eu não gosto de filmes.",
+      "r": "That is okay! Maybe you like music or sports.",
+      "rPt": "Tudo bem! Talvez você goste de música ou de esporte.",
+      "k": [
+       "no",
+       "hate"
+      ]
+     }
+    ]
+   },
+   {
+    "en": "What is Dunesday?",
+    "pt": "O que é Dunesday?",
+    "o": [
+     {
+      "en": "It is two words together.",
+      "pt": "São duas palavras juntas.",
+      "r": "Yes! Dune and Doomsday. Good job!",
+      "rPt": "Isso! Dune e Doomsday. Muito bem!",
+      "k": [
+       "two words",
+       "together",
+       "dune and",
+       "mix",
+       "words"
+      ]
+     },
+     {
+      "en": "It is a new movie.",
+      "pt": "É um filme novo.",
+      "r": "Not really. It is a funny name for the day. It is Dune and Doomsday together.",
+      "rPt": "Na verdade, não. É um nome engraçado para o dia. É Dune e Doomsday juntos.",
+      "k": [
+       "movie",
+       "film"
+      ]
+     },
+     {
+      "en": "It is a party at the cinema.",
+      "pt": "É uma festa no cinema.",
+      "r": "Yes, it was like a party! The name is Dune and Doomsday together.",
+      "rPt": "Sim, foi como uma festa! O nome é Dune e Doomsday juntos.",
+      "k": [
+       "party",
+       "day",
+       "fans"
+      ]
+     }
+    ]
+   },
+   {
+    "en": "Which movie do you want to see?",
+    "pt": "Qual filme você quer ver?",
+    "o": [
+     {
+      "en": "I want to see Avengers.",
+      "pt": "Quero ver Vingadores.",
+      "r": "Good idea! There are many heroes in that movie.",
+      "rPt": "Boa ideia! Há muitos heróis nesse filme.",
+      "k": [
+       "avengers",
+       "heroes",
+       "first"
+      ]
+     },
+     {
+      "en": "I want to see Dune.",
+      "pt": "Quero ver Duna.",
+      "r": "Nice! Get ready for a lot of sand.",
+      "rPt": "Legal! Prepare-se para muita areia.",
+      "k": [
+       "dune",
+       "sand",
+       "second"
+      ]
+     },
+     {
+      "en": "I want to see the two movies.",
+      "pt": "Quero ver os dois filmes.",
+      "r": "Wow! You need a lot of popcorn.",
+      "rPt": "Uau! Você precisa de muita pipoca.",
+      "k": [
+       "two",
+       "both"
+      ]
+     }
+    ]
+   },
+   {
+    "en": "Who is the villain in Avengers?",
+    "pt": "Quem é o vilão em Vingadores?",
+    "o": [
+     {
+      "en": "The villain is Doctor Doom.",
+      "pt": "O vilão é o Doutor Destino.",
+      "r": "Yes! And the actor is Robert Downey Junior.",
+      "rPt": "Isso! E o ator é Robert Downey Jr.",
+      "k": [
+       "doom",
+       "doctor",
+       "robert",
+       "downey"
+      ]
+     },
+     {
+      "en": "The villain is Iron Man.",
+      "pt": "O vilão é o Homem de Ferro.",
+      "r": "Almost! It is the same actor, but the villain is Doctor Doom.",
+      "rPt": "Quase! É o mesmo ator, mas o vilão é o Doutor Destino.",
+      "k": [
+       "iron"
+      ]
+     },
+     {
+      "en": "I don't know.",
+      "pt": "Eu não sei.",
+      "r": "No problem! It is Doctor Doom.",
+      "rPt": "Sem problema! É o Doutor Destino.",
+      "k": [
+       "don't know",
+       "dont know",
+       "not know",
+       "no idea"
+      ]
+     }
+    ]
+   },
+   {
+    "en": "Where do you watch movies?",
+    "pt": "Onde você assiste a filmes?",
+    "o": [
+     {
+      "en": "I watch movies at home.",
+      "pt": "Eu assisto a filmes em casa.",
+      "r": "Nice! The sofa is very good.",
+      "rPt": "Legal! O sofá é muito bom.",
+      "k": [
+       "home",
+       "house",
+       "tv",
+       "sofa",
+       "bed"
+      ]
+     },
+     {
+      "en": "I go to the cinema.",
+      "pt": "Eu vou ao cinema.",
+      "r": "I love it! The screen is big and the sound is loud.",
+      "rPt": "Adoro! A tela é grande e o som é alto.",
+      "k": [
+       "cinema",
+       "theater",
+       "mall",
+       "shopping"
+      ]
+     },
+     {
+      "en": "I watch movies on my phone.",
+      "pt": "Eu assisto a filmes no celular.",
+      "r": "Good! You can watch on the bus too.",
+      "rPt": "Bom! Você pode assistir no ônibus também.",
+      "k": [
+       "phone",
+       "cell"
+      ]
+     }
+    ]
+   },
+   {
+    "en": "What do you eat at the cinema?",
+    "pt": "O que você come no cinema?",
+    "o": [
+     {
+      "en": "I eat popcorn.",
+      "pt": "Eu como pipoca.",
+      "r": "Popcorn is my favorite! Thank you for the chat.",
+      "rPt": "Pipoca é a minha favorita! Obrigado pelo papo.",
+      "k": [
+       "popcorn"
+      ]
+     },
+     {
+      "en": "I eat chocolate.",
+      "pt": "Eu como chocolate.",
+      "r": "Yummy! Can I have some? Thank you for the chat.",
+      "rPt": "Que delícia! Posso comer um pouco? Obrigado pelo papo.",
+      "k": [
+       "chocolate",
+       "candy",
+       "sweet"
+      ]
+     },
+     {
+      "en": "I don't eat at the cinema.",
+      "pt": "Eu não como no cinema.",
+      "r": "Okay! You save money. Thank you for the chat.",
+      "rPt": "Certo! Você economiza dinheiro. Obrigado pelo papo.",
+      "k": [
+       "nothing",
+       "eat"
+      ]
+     }
+    ]
+   }
+  ]
+ }
 }

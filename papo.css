@@ -1,0 +1,25 @@
+/* Papo com o Lero */
+#papo{border:0;padding:0;margin:0;width:100%;max-width:none;height:100%;height:100dvh;max-height:none;background:#f3f1f6;color:#08070a;overflow:hidden}
+#papo[open]{display:flex;flex-direction:column}#papo::backdrop{background:#f3f1f6}
+#papo button{font:600 15px/1.2 Figtree,Arial,sans-serif;min-height:44px;border-radius:24px;padding:8px 16px}
+.p-top{background:#0c0c0c;color:#fff;padding:calc(8px + env(safe-area-inset-top,0px)) max(16px,calc(50vw - 340px)) 10px}
+.p-top>div:first-child{display:flex;align-items:center;gap:12px}.p-top img{width:52px;height:auto;flex:none}.p-top span{flex:1;min-width:0}.p-top b{display:block;font:800 20px/1.15 Outfit,Arial,sans-serif}.p-top small{display:block;font-size:14px;color:#c9c5d2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#papo .p-top button{background:none;color:#fff;box-shadow:inset 0 0 0 2px #777}
+.p-abas{display:flex;gap:8px;margin-top:10px}.p-abas[hidden]{display:none}#papo .p-abas button{flex:1;justify-content:center;box-shadow:none;background:#2b2931}#papo .p-abas [aria-pressed=true]{background:#ffd23f;color:#17151c}
+.p-msgs{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:18px max(14px,calc(50vw - 340px));display:flex;flex-direction:column;gap:12px}
+.pm{max-width:88%}.pm p{margin:0}.pm.le{display:flex;gap:8px;align-items:flex-end;align-self:flex-start}.pm.le>img{width:46px;height:auto;flex:none}
+.pm.le>div{background:#ffd23f;color:#17151c;border-radius:22px 22px 22px 5px;padding:12px 16px}.pe{font-size:20px;line-height:1.4;font-weight:500}.pm .pp{font-size:16px;margin-top:6px;padding-top:6px;border-top:1px solid #17151c44}
+.pb{display:flex;gap:6px;margin-top:8px}#papo .pb button{background:#fff8;color:#17151c;font-size:14px;padding:6px 14px}
+.pm.eu{align-self:flex-end;background:#17151c;color:#fff;border-radius:22px 22px 5px 22px;padding:12px 16px;font-size:19px;line-height:1.4;overflow-wrap:anywhere}
+.pm.av{align-self:center;max-width:100%;background:#e2dde9;border-radius:16px;padding:11px 16px;font-size:16px;line-height:1.45}.pm.av button{margin-top:10px;background:#17151c;color:#fff}
+.pm.co{align-self:flex-end;background:#fff;border:2px solid #1fa85a;border-radius:18px;padding:11px 16px;font-size:16px}.pm.co .pe{font-size:18px;font-weight:700}.pm.co small{display:block;font-size:15px;color:#3d3945;margin-top:4px}#papo .pm.co .pb button{background:#e2dde9}
+.pens{display:flex;gap:6px;padding:8px 2px}.pens i{width:10px;height:10px;border-radius:50%;background:#17151c;animation:p-pen 1s infinite}.pens i:nth-child(2){animation-delay:.15s}.pens i:nth-child(3){animation-delay:.3s}@keyframes p-pen{50%{opacity:.2}}
+.p-pe{background:#fff;border-top:1px solid #cfc9d8;padding:10px max(14px,calc(50vw - 340px)) calc(10px + env(safe-area-inset-bottom,0px))}
+.p-ops{display:grid;gap:7px}.p-ops:not(:empty){margin-bottom:10px;max-height:38vh;overflow-y:auto}#papo .p-ops button{display:block;text-align:left;background:#fff5d1;color:#17151c;box-shadow:inset 0 0 0 2px #ffd23f;border-radius:16px;font-size:17px;padding:9px 15px;width:100%}.p-ops small{display:block;font-size:14px;font-weight:500;color:#57535f;margin-top:2px}
+.p-at{display:flex;gap:8px;margin-bottom:10px}.p-at[hidden]{display:none}#papo .p-at button{background:#e2dde9;color:#17151c}
+.p-pe form{display:flex;gap:8px;align-items:center}.p-pe input{flex:1;min-width:0;font:500 18px Figtree,Arial,sans-serif;padding:12px 16px;border:2px solid #aaa3b5;border-radius:26px;min-height:52px;background:#fff;color:#08070a}
+#papo form button{width:52px;height:52px;min-height:52px;flex:none;padding:0;display:grid;place-items:center;border-radius:50%;background:#e2dde9;color:#17151c}#papo form .p-env{background:#ffd23f}#papo form button:disabled{opacity:.45}#papo form svg{width:24px;height:24px;fill:currentColor}#papo form .rec{background:#c62828;color:#fff;animation:t-p 1.2s infinite}
+.p-nota{font-size:15px;color:#3d3945;margin:6px 4px 0}.p-nota:empty{display:none}
+.cv{display:flex;align-items:center;gap:18px;background:var(--c);color:#17151c;border-radius:22px;padding:16px 22px}.cv img{width:96px;height:auto;flex:none}.cv h2{font-size:26px;margin:0 0 4px}.cv p{margin:0 0 12px}.cv button{background:#17151c;color:#fff}.sec.cvs{border:0;padding-top:0}
+@media(max-width:480px){.pe{font-size:18px}.cv{padding:16px;gap:12px}.cv img{width:76px}.cv h2{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.pens i,#papo form .rec{animation:none}}
